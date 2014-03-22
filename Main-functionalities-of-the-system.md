@@ -15,6 +15,6 @@
   4. Extracts geo location and camera information from photos
   5. Identify bad files ( Malwares, trojans, viruses )
   6. Detect and Identify faces on photos
-Search photos by face
-Transcribing audio files and extract strings
-OCR graphics and extract strings
+  7. Search photos by face
+  8. Transcribing audio files and extract strings
+  9. OCR graphics and extract strings
