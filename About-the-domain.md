@@ -1,6 +1,6 @@
-# Glossary
+## Glossary
 
-# General knowledge about the domain
+## General knowledge about the domain
 
-# Tasks and procedures
+## Tasks and procedures
 
