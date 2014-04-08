@@ -1,4 +1,4 @@
-## The Architecture
+
 
 #The architecture of the system describes the whole procedure of the developing system. 
 •	Disk image
