@@ -1,3 +1,4 @@
+![Architecture](https://github.com/scorelab/OpenDF/wiki/images/OpenDF Architectur.png)
 > The architecture of the system describes the whole procedure of the developing system. 
 
 ### Disk images
