@@ -24,8 +24,8 @@ Maven should be in your system path to deploy the project
 
 Create a user with "OpenDFU" user name @ localhost that identified by 123.
 Then use opendf and grant all on opendf to that user.
-Deploy the OpenDF using the OpenDF-ear-1.0-SNAPSHOT.ear
-
+Start a glassfish domain and deploy by asadmin deploy "snapshot-path" and the default port is 8080.
+Deploy the OpenDF using the OpenDF-ear-1.0-SNAPSHOT.ear in OpenDF\OpenDF-ear\target.
 
 ## For Just Sneak Peek
 
