@@ -27,9 +27,8 @@ Create a user with "OpenDFU" user name @ localhost that identified by 123.
 
 Then use opendf and grant all on opendf to that user.
 
-Start a glassfish domain and deploy by asadmin deploy "snapshot-path" and the default port is 8080.
+Start a glassfish domain and deploy by asadmin deploy "OpenDF\OpenDF-ear\targetOpenDF-ear-1.0-SNAPSHOT.ear" and the default port is 8080.
 
-Deploy the OpenDF using the OpenDF-ear-1.0-SNAPSHOT.ear in OpenDF\OpenDF-ear\target.
 
 ## For Just Sneak Peek
 
