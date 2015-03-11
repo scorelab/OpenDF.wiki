@@ -4,7 +4,7 @@ Installing could be done in several ways, differ on your environment, your devel
 
 ## For Development
 
-### 3). With Netbeans
+### 1). With Netbeans
 Open the Maven project with Netbeans ( Netbeans 8.0 or higher recommended ), do a `build with dependencies` and then you can Run, netbeans will deploy the application to the Glassfish server. 
 > Netbeans should automatically create the JDBS connections and connection pools, JMS Resources, JMS Factories, etc.  
 If it is not the case, then have to configure them manually.
