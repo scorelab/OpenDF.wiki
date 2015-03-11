@@ -14,17 +14,21 @@ Use `Open Required Projects` option to open the ear, ejb and web projects.
 ### 2). Manual installation process
 Deploy the OpenDF project 
 manually with following commands.  
+
 Maven should be in your system path to deploy the project
  and use the following code to fix seluth kit dependency .
 
-"mvn install:install-file -Dfile=sleuthkit/bindings/java/dist/Tsk_DataModel.jar -DgroupId=org.sleuthkit
+>"mvn install:install-file -Dfile=sleuthkit/bindings/java/dist/Tsk_DataModel.jar -DgroupId=org.sleuthkit
  -DartifactId=Tsk_DataModel -Dversion=4.1.3 -Dpackaging=jar"
  
  Then do a mvn clean install.
 
 Create a user with "OpenDFU" user name @ localhost that identified by 123.
+
 Then use opendf and grant all on opendf to that user.
+
 Start a glassfish domain and deploy by asadmin deploy "snapshot-path" and the default port is 8080.
+
 Deploy the OpenDF using the OpenDF-ear-1.0-SNAPSHOT.ear in OpenDF\OpenDF-ear\target.
 
 ## For Just Sneak Peek
