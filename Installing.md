@@ -25,7 +25,7 @@ Maven should be in your system path to deploy the project
 
 Create a user with "OpenDFU" user name @ localhost that identified by 123.
 
-Check to see whether all the tables inside the OpenDF database is already created and whether they are visible to the user OpenDFU. If the tables are missing use the sql statements inside 'db/OpenDF.sql' file to create the tables manually. 
+Check to see whether all the tables inside the OpenDF database is already created and whether they are visible to the user OpenDFU. If the tables are missing use the sql statements inside `db/OpenDF.sql` file to create the tables manually. 
 
 Then use opendf and grant all on opendf to that user.
 
