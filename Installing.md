@@ -29,9 +29,25 @@ Check to see whether all the tables inside the OpenDF database is already create
 
 Then use opendf and grant all on opendf to that user.
 
+Building the sleuthkit
+
+1. Open a terminal and change the directory to the sleuthkit directory.
+2. Run the following commands one by one.
+ > ./bootstrap
+ > ./configure
+ > make
+ > sudo make install
+
+
+
 Start a glassfish domain and deploy by asadmin deploy "OpenDF\OpenDF-ear\targetOpenDF-ear-1.0-SNAPSHOT.ear" and the default port is 8080.
 
+Should you get any errors when analyzing the files check whether you have the file libtsk.so inside `sleuthkit/tsk/.libs` and if so add the directory path as a PATH variable. 
 
+If u are using bash the command should be 
+`echo 'export PATH=$PATH:/your_path_to_libtsk.so'  >> ~/.bashrc` 
+
+Then deploy the OpenDF-ear.
 
 ## For Just Sneak Peek
 
