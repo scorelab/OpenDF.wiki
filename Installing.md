@@ -33,9 +33,13 @@ Building the sleuthkit
 
 1. Open a terminal and change the directory to the sleuthkit directory.
 2. Run the following commands one by one.
+
  > ./bootstrap
+
  > ./configure
+
  > make
+
  > sudo make install
 
 
