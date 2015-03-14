@@ -49,6 +49,7 @@ Start a glassfish domain and deploy by asadmin deploy "OpenDF\OpenDF-ear\targetO
 Should you get any errors when analyzing the files check whether you have the file libtsk.so inside `sleuthkit/tsk/.libs` and if so add the directory path as a PATH variable. 
 
 If u are using bash the command should be 
+
 `echo 'export PATH=$PATH:/your_path_to_libtsk.so'  >> ~/.bashrc` 
 
 Then deploy the OpenDF-ear.
