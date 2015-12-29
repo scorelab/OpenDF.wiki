@@ -29,6 +29,8 @@ Check to see whether all the tables inside the OpenDF database is already create
 
 Then use opendf and grant all on opendf to that user.
 
+Detailed instructions for setting up the database including all necessary commands can be found in `db/README.md`.
+
 Building the sleuthkit
 
 1. Open a terminal and change the directory to the sleuthkit directory.
