@@ -23,6 +23,8 @@ Maven should be in your system path to deploy the project
  
  Then do a mvn clean install.
 
+##### Setting up the database
+
 Create a user with "OpenDFU" user name @ localhost that identified by 123.
 
 Check to see whether all the tables inside the OpenDF database is already created and whether they are visible to the user OpenDFU. If the tables are missing use the sql statements inside `db/OpenDF.sql` file to create the tables manually. 
@@ -31,7 +33,12 @@ Then use opendf and grant all on opendf to that user.
 
 Detailed instructions for setting up the database including all necessary commands can be found in `db/README.md`.
 
-Building the sleuthkit
+##### Building the sleuthkit
+
+1. Open a terminal in the root OpenDF directory.
+2. Run `./build_sleuthkit`
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; OR
 
 1. Open a terminal and change the directory to the sleuthkit directory.
 2. Run the following commands one by one.
@@ -44,7 +51,7 @@ Building the sleuthkit
 
  > sudo make install
 
-
+##### Deploying OpenDF
 
 Start a glassfish domain and deploy by asadmin deploy "OpenDF\OpenDF-ear\targetOpenDF-ear-1.0-SNAPSHOT.ear" and the default port is 8080.
 
