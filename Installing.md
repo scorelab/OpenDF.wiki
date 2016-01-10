@@ -36,7 +36,7 @@ Detailed instructions for setting up the database including all necessary comman
 ##### Building the sleuthkit
 
 1. Open a terminal in the root OpenDF directory.
-2. Run `./build_sleuthkit`
+2. Run `cd scripts/ && ./build_sleuthkit`
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; OR
 
