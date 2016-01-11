@@ -12,14 +12,27 @@ If it is not the case, then have to configure them manually.
 
 Use `Open Required Projects` option to open the ear, ejb and web projects.
 ### 2). Manual installation process
-Deploy the OpenDF project 
-manually with following commands.  
 
-Maven should be in your system path to deploy the project
- and use the following code to fix seluth kit dependency .
+#### Installing Packages
+For setting up and deploying the app you need the following packages:
 
->"mvn install:install-file -Dfile=sleuthkit/bindings/java/dist/Tsk_DataModel.jar -DgroupId=org.sleuthkit
- -DartifactId=Tsk_DataModel -Dversion=4.1.3 -Dpackaging=jar"
+For fixing seluth kit dependency:
+
+maven > sudo apt-get install mvn
+maven2 > sudo apt-get install mvn2
+
+For setting up the database:
+
+mysql-client-core-5.5 > sudo apt-get install mysql-client-core-5.5
+mysql-server-5.5 > sudo apt-get install mysql-server-5.5
+mysql-server > sudo apt-get install mysql-server
+
+#### Fixing seluth kit dependency 
+
+Use the following code to fix seluth kit dependency .
+
+>mvn install:install-file -Dfile=sleuthkit/bindings/java/dist/Tsk_DataModel.jar -DgroupId=org.sleuthkit
+ -DartifactId=Tsk_DataModel -Dversion=4.1.3 -Dpackaging=jar
  
  Then do a mvn clean install.
 
