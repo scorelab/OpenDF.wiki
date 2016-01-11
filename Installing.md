@@ -52,6 +52,8 @@ Install Mysql:
 
 #####For building the sleuthkit:
 
+>sudo apt-get install git
+
 >sudo apt-get install automake
 
 >sudo apt-get install libtool
