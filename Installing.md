@@ -66,7 +66,7 @@ Install Glassfish:
 
 >wget download.java.net/glassfish/4.0/release/glassfish-4.0.zip
 
->apt-get install unzip
+>sudo apt-get install unzip
 
 >unzip glassfish-4.0.zip -d /opt
 
