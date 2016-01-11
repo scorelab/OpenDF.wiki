@@ -24,11 +24,13 @@ For fixing seluth kit dependency:
 
 For setting up the database:
 
-`sudo apt-get install mysql-client-core-5.5`
+`sudo apt-get install mysql-server-core-5.5`
 
 `sudo apt-get install mysql-server-5.5`
 
 `sudo apt-get install mysql-server`
+
+`sudo apt-get install mysql-client`
 
 
 #### Fixing seluth kit dependency 
