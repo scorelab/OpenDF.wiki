@@ -18,19 +18,19 @@ For setting up and deploying the app you need the following packages:
 
 For fixing seluth kit dependency:
 
-`sudo apt-get install mvn`
+>sudo apt-get install mvn
 
-`sudo apt-get install mvn2`
+>sudo apt-get install mvn2
 
 For setting up the database:
 
-`sudo apt-get install mysql-server-core-5.5`
+>sudo apt-get install mysql-server-core-5.5
 
-`sudo apt-get install mysql-server-5.5`
+>sudo apt-get install mysql-server-5.5
 
-`sudo apt-get install mysql-server`
+>sudo apt-get install mysql-server
 
-`sudo apt-get install mysql-client`
+>sudo apt-get install mysql-client
 
 
 #### Fixing seluth kit dependency 
