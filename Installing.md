@@ -15,7 +15,7 @@ Use `Open Required Projects` option to open the ear, ejb and web projects.
 
 ##### Installing Packages
 
-For setting up and deploying the app you need several packages, you can see how to install them [here](https://github.com/scorelab/OpenDF/wiki/Needed-Packages).
+For setting up and deploying the app you need several packages, you can see how to install them [here](https://github.com/scorelab/OpenDF/wiki/Dependencies).
 
 
 ##### Fixing seluth kit dependency 
