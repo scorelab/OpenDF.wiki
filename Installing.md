@@ -13,12 +13,12 @@ If it is not the case, then have to configure them manually.
 Use `Open Required Projects` option to open the ear, ejb and web projects.
 ### 2). Manual installation process
 
-#### Installing Packages
+##### Installing Packages
 
 For setting up and deploying the app you need several packages, you can see how to install them [here](https://github.com/scorelab/OpenDF/wiki/Needed-Packages).
 
 
-#### Fixing seluth kit dependency 
+##### Fixing seluth kit dependency 
 
 Use the following code to fix seluth kit dependency .
 
@@ -57,7 +57,27 @@ Detailed instructions for setting up the database including all necessary comman
 
 ##### Deploying OpenDF
 
-Start a glassfish domain and deploy by asadmin deploy "OpenDF\OpenDF-ear\targetOpenDF-ear-1.0-SNAPSHOT.ear" and the default port is 8080.
+Start a glassfish domain:
+
+>asadmin start-domain
+
+>wget http://dev.mysql.com/get/Downloads/Connector-J/mysql-connector-java-5.1.38.zip
+
+>unzip mysql-connector-java-5.1.38.zip
+
+>asadmin add-library --type ext mysql-connector-java-5.1.38/mysql-connector-java-5.1.38-bin.jar
+
+>asadmin restart-domain
+
+Deploy OpenDF to the Glassfish server:
+
+>asadmin add-resources "OpenDF-ejb/src/main/setup/glassfish-resources.xml"
+
+>asadmin add-resources "OpenDF-web/src/main/setup/glassfish-resources.xml"
+
+>asadmin deploy "OpenDF-ear/target/OpenDF-ear-1.0-SNAPSHOT.ear"
+
+You can access to the OpenDF web app by going to: [http://localhost:8080/OpenDF-web/](http://localhost:8080/OpenDF-web/)
 
 Should you get any errors when analyzing the files check whether you have the file libtsk.so inside `sleuthkit/tsk/.libs` and if so add the directory path as a PATH variable. 
 
