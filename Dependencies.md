@@ -17,33 +17,17 @@ Install Java:
 
 Install Maven:
 
->sudo apt-get install mvn
-
->sudo apt-get install mvn2
+>sudo apt-get install mvn mvn2
 
 #####For setting up the database:
 
 Install Mysql:
 
->sudo apt-get install mysql-client-core-5.5
-
->sudo apt-get install mysql-server-core-5.5
-
->sudo apt-get install mysql-server-5.5
-
->sudo apt-get install mysql-server
-
->sudo apt-get install mysql-client
+>sudo apt-get install mysql-client-core-5.5 mysql-server-core-5.5 mysql-server-5.5 mysql-server mysql-client
 
 #####For building the sleuthkit:
 
->sudo apt-get install git
-
->sudo apt-get install automake
-
->sudo apt-get install libtool
-
->sudo apt-get install build-essential
+>sudo apt-get install git automake libtool build-essential
 
 #####For Deploying OpenDF
 
