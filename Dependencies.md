@@ -13,11 +13,11 @@ Install Java:
 
 >sudo apt-get update
 
->sudo apt-get install openjdk-7-jdk
+>sudo apt-get install openjdk-8-jdk
 
 Install Maven:
 
->sudo apt-get install mvn mvn2
+>sudo apt-get install maven maven2
 
 #####For setting up the database:
 
