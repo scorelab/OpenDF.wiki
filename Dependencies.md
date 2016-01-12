@@ -37,4 +37,4 @@ Install Glassfish:
 
 >sudo apt-get install unzip
 
->unzip glassfish-4.0.zip -d /opt
+>sudo unzip glassfish-4.0.zip -d /opt
