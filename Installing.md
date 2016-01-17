@@ -11,6 +11,7 @@ If this is not the case, then you have to configure them manually. Note: For Net
 
 1) As Netbeans is a GUI, sudo Netbeans won't work. Install gksu using: 
 > sudo apt-get install gksu 
+
 2) Then, you cd to the bin folder in Netbeans and run 
 > gksu ./netbeans
 
