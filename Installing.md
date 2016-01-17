@@ -7,7 +7,8 @@ Installing could be done in several ways, differ on your environment, your devel
 ### 1). With Netbeans
 Open the Maven project with Netbeans ( Netbeans 8.0 or higher recommended ), do a `build with dependencies` and then you can Run, netbeans will deploy the application to the Glassfish server. You will also be required to create the necessary MySQL database for the application to run. To do this, go to `db/README.md` and read it up. It gives detailed instructions from start to end.  
 > Netbeans should automatically create the JDBS connections and connection pools, JMS Resources, JMS Factories, etc.  
-If it is not the case, then have to configure them manually. Note: For Netbeans to do this; you will be required to run Netbeans in sudo mode, to give it the required permissions. This is how you go about this: 
+If this is not the case, then you have to configure them manually. Note: For Netbeans to do this; you will be required to run Netbeans in sudo mode, to give it the required permissions. This is how you go about this: 
+
 1) As Netbeans is a GUI, sudo Netbeans won't work. Install gksu using: 
 > sudo apt-get install gksu 
 2) Then, you cd to the bin folder in Netbeans and run 
