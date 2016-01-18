@@ -17,6 +17,9 @@ If this is not the case, then you have to configure them manually. Note: For Net
 
 Once done, everything should work. 
 
+>If you still get yet, another MySQL error, you need a mysql / java connector. Download it from: 
+[here ](http://dev.mysql.com/downloads/connector/j/)
+Extract the mysql-connector-java .jar from the archive. Then place it into the glassfish external lib directory {INSTALL DIR}/glassfish/domains/domain1/lib/ext and restart your glassfish server. 
 
 Use `Open Required Projects` option to open the ear, ejb and web projects.
 ### 2). Manual installation process
