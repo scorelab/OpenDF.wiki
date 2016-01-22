@@ -24,8 +24,11 @@ That'll set up OpenDF in the container created by docker.
 
 1) Enter MySQL by typing:  
 ` mysql -u root -p`
+
 2) The password is 'rooot' 
-3) Then execute: `insert into User( username, password, email, name, level)  values('_username_', '_password_', 'anything@gmail.com', 'name', '12345678910');` put anything into the fields. 
+
+3) Then execute: 
+`insert into User( username, password, email, name, level)  values('_username_', '_password_', 'anything@gmail.com', 'name', '12345678910');` put anything into the fields. 
 
 That should setup OpenDF successfully. 
 
