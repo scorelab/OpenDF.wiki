@@ -1,12 +1,12 @@
  
 
-Requirements:
+**Requirements:**
 
 1) Docker installed on your PC. Use the following guide to install: [Docker-Installation](https://docs.docker.com/engine/installation/ubuntulinux/)
 
 2) OpenDF cloned onto your PC. Get OpenDF from here: [OpenDF](https://github.com/scorelab/OpenDF)
 
-Steps.
+**Steps:**
 
 1) First, you'll need to build the image.
 
