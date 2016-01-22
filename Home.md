@@ -1,5 +1,5 @@
-# OpenDF : A Digital Forensics Cloud Tool
-   Digital forensics tools are used to investigate the cyber crimes happening nowadays. The more the powerful the tool is the more easy it is to gather evidences. Our aim is to develop a powerful Digital Forensics tool with the power of the cloud computing to enable the investigators mine the evidences effectively and report successfully. 
+# OpenDF: A Digital Forensics Cloud Tool
+   Digital forensics tools are used to investigate cyber crimes happening nowadays. The more powerful the tool is the easier it is to gather evidence. Our aim is to develop a powerful Digital Forensics tool with the power of cloud computing to enable the investigators mine the evidences effectively and report successfully. 
 
 ## The Goal and Objectives
 To develop a cloud based digital forensics tool to make cyber crime investigation more efficient and effective.
