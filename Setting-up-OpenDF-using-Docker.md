@@ -20,7 +20,8 @@ cd to the OpenDF directory and run:
 
 That'll set up OpenDF in the container created by docker. 
 
->> Note: In order to use OpenDF properly, you'd require your user inserted into the SQL database. In that case, follow the steps: 
+>> Note: In order to use OpenDF properly, you'd require your user inserted into the SQL database. In that case, read the following steps: 
+
 1) Enter MySQL by typing:  
 ` mysql -u root -p`
 2) The password is 'rooot' 
