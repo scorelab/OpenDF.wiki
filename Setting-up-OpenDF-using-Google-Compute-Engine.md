@@ -23,3 +23,6 @@ You can insert your user into the mySQL database, use this command: `insert into
 > In case you only want to test OpenDF, use ‘ mvn appengine:devserver’ instead.
 Visit http://localhost:8080/ to access your app. ^^ 
 
+
+
+If you don't have experience working with Google Compute Engine or Ubuntu Linux, then you can go to [this blog](https://opendfblog.wordpress.com/2016/01/24/deploying-opendf-on-google-compute-engine/), with an step by step guide to deploy OpenDF on Google Compute Engine.
