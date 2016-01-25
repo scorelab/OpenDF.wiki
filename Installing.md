@@ -103,4 +103,6 @@ Then deploy the OpenDF-ear.
 ### 1). Using Vagrant
 You can simply use the Vagrant to spawn an OpenDF instance on a Virtualbox VM. If you have Vagrant you can charm the `vagrant up` command.
 
- 
+####Detailed Instructions
+
+If you feel lost about trying to deploy OpenDF, just go to this [post](https://opendfblog.wordpress.com/2016/01/25/deploying-opendf/). It's written in simple English and will guide you step by step through the installation process.
