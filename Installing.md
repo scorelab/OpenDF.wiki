@@ -29,9 +29,9 @@ Use `Open Required Projects` option to open the ear, ejb and web projects.
 For setting up and deploying the app you need several packages, you can see how to install them [here](https://github.com/scorelab/OpenDF/wiki/Dependencies).
 
 
-##### Fixing seluth kit dependency 
+##### Fixing sleuth kit dependency 
 
-Use the following code to fix seluth kit dependency .
+Use the following code to fix sleuth kit dependency .
 
 >mvn install:install-file -Dfile=sleuthkit/bindings/java/dist/Tsk_DataModel.jar -DgroupId=org.sleuthkit
  -DartifactId=Tsk_DataModel -Dversion=4.1.3 -Dpackaging=jar
