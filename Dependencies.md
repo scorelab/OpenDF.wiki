@@ -1,7 +1,7 @@
 #### Installing Packages
 For setting up and deploying the app you need the following packages:
 
-#####For fixing seluth kit dependency:
+#####For fixing sleuth kit dependency:
 
 Install Java:
 
@@ -11,7 +11,7 @@ Install Java:
 
 Install Maven:
 
->sudo apt-get install maven maven2
+>sudo apt-get install maven
 
 #####For setting up the database:
 
