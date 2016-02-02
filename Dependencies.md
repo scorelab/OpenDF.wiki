@@ -23,7 +23,7 @@ Install Maven:
 
 Install Mysql:
 
->sudo apt-get install mysql-client-core-5.5 mysql-server-core-5.5 mysql-server-5.5 mysql-server mysql-client
+>sudo apt-get install mysql-server mysql-client
 
 #####For building the sleuthkit:
 
