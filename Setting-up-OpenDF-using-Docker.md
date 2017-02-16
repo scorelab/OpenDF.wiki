@@ -16,7 +16,7 @@ cd to the OpenDF directory and run:
 
 2) We'll need a container with an OpenDF instance running inside it. Use command:
 
-`sudo docker run -name my_first_odf_instance -i -t my_opendf`
+`sudo docker run --name my_first_odf_instance -i -t my_opendf`
 
 That'll set up OpenDF in the container created by docker. 
 
