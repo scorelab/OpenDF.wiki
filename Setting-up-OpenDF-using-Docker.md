@@ -14,6 +14,20 @@ cd to the OpenDF directory and run:
 
 `sudo docker build -t my_opendf .`
 
+_if this command gives an error_
+
+> "docker build" requires exactly 1 argument(s).
+
+> See 'docker build --help'.
+
+> Usage:  docker build [OPTIONS] PATH | URL | -
+
+> Build an image from a Dockerfile
+
+_try_ 
+
+`sudo docker build -t my_opendf ./`
+
 2) We'll need a container with an OpenDF instance running inside it. Use command:
 
 `sudo docker run --name my_first_odf_instance -i -t my_opendf`
